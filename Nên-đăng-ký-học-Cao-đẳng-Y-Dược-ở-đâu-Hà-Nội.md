@@ -14,8 +14,10 @@ Có thể nói đây là một tin vui dành cho tất cả phụ huynh cũng nh
 
 ![truong-cao-dang-y-duoc-pasteur-thai-thinh-1](http://truongcaodangyduochanoi.edu.vn/wp-content/uploads/2016/11/truong-cao-dang-y-duoc-pasteur-thai-thinh-1.png)
 
-**Trường Cao đẳng Y Dược Pasteur Hà Nội **
-**Địa chỉ : số 4, Trần Phú, phường Mộ Lao, Quận Hà Đông, Hà Nội **
+**Trường Cao đẳng Y Dược Pasteur Hà Nội**
+
+**Địa chỉ : số 4, Trần Phú, phường Mộ Lao, Quận Hà Đông, Hà Nội**
+
 **HOTLINE tư vấn tuyển sinh : 0466 55 65 75 – 0989 55 99 63**
 
 Ngay từ bây giờ, các bạn đã có thể liên hệ nộp hồ sơ đăng ký xét tuyển để theo học các ngành Y Dược năm 2017 tại Trường Cao đẳng Y Dược Pasteur Hà Nội theo thông tin ở trên!
